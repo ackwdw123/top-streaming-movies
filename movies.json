@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:36:23.173240Z",
+  "generated_at": "2026-11-29T19:59:11.672304Z",
   "source": "TMDB",
   "region": "US",
   "type": "movie",
@@ -8,7 +8,7 @@
       "id": 1480665,
       "title": "The Hunchback, Soul of Paris",
       "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-      "rating": 6.9,
+      "rating": 6.7,
       "release_date": "2026-11-27",
       "poster_url": "https://image.tmdb.org/t/p/w500/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
       "tmdb_url": "https://www.themoviedb.org/movie/1480665",
@@ -34,44 +34,6 @@
       ]
     },
     {
-      "id": 1458300,
-      "title": "The Mosquito Bowl",
-      "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-      "rating": 7.4,
-      "release_date": "2026-10-29",
-      "poster_url": "https://image.tmdb.org/t/p/w500/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1458300",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 1280115,
-      "title": "Way of the Warrior Kid",
-      "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
-      "rating": 7.6,
-      "release_date": "2026-11-24",
-      "poster_url": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1280115",
-      "providers": [
-        "Apple TV",
-        "Apple TV Amazon Channel"
-      ]
-    },
-    {
-      "id": 1506401,
-      "title": "The Child",
-      "overview": "The story of Mariaje and Nicasio, the mother and grandfather of one of the children who died in a gas explosion in a town in the Basque Country in October 1980. On a journey marked by unexpected emotions, Mariaje and Nicasio search for - and find - their own unique way to overcome their loss.",
-      "rating": 6.0,
-      "release_date": "2026-11-13",
-      "poster_url": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1506401",
-      "providers": [
-        "Netflix"
-      ]
-    },
-    {
       "id": 969681,
       "title": "Spider-Man: Brand New Day",
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
@@ -88,24 +50,23 @@
       ]
     },
     {
-      "id": 1195803,
-      "title": "Wicker",
-      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-      "rating": 7.5,
-      "release_date": "2026-10-21",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1195803",
+      "id": 1280115,
+      "title": "Way of the Warrior Kid",
+      "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
+      "rating": 7.7,
+      "release_date": "2026-11-24",
+      "poster_url": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1280115",
       "providers": [
-        "Amazon Video",
-        "Apple TV Store",
-        "Fandango At Home"
+        "Apple TV",
+        "Apple TV Amazon Channel"
       ]
     },
     {
       "id": 1765072,
       "title": "You Can See Everything",
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "rating": 8.6,
+      "rating": 8.5,
       "release_date": "2026-10-16",
       "poster_url": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
       "tmdb_url": "https://www.themoviedb.org/movie/1765072",
@@ -116,23 +77,63 @@
       ]
     },
     {
-      "id": 1269325,
-      "title": "Drishyam: The Conclusion",
-      "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
-      "rating": 7.9,
-      "release_date": "2026-10-02",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1269325",
+      "id": 1458300,
+      "title": "The Mosquito Bowl",
+      "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+      "rating": 7.5,
+      "release_date": "2026-10-29",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1458300",
       "providers": [
         "Netflix",
         "Netflix Standard with Ads"
       ]
     },
     {
+      "id": 1423191,
+      "title": "Resident Evil",
+      "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "rating": 7.5,
+      "release_date": "2026-09-16",
+      "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1423191",
+      "providers": [
+        "Amazon Video",
+        "Apple TV Store",
+        "Fandango At Home"
+      ]
+    },
+    {
+      "id": 1506401,
+      "title": "The Child",
+      "overview": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
+      "rating": 8.0,
+      "release_date": "2026-11-13",
+      "poster_url": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1506401",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 1281331,
+      "title": "The Social Reckoning",
+      "overview": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets.",
+      "rating": 6.9,
+      "release_date": "2026-10-07",
+      "poster_url": "https://image.tmdb.org/t/p/w500/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1281331",
+      "providers": [
+        "Amazon Video",
+        "Apple TV Store",
+        "Fandango At Home"
+      ]
+    },
+    {
       "id": 1595124,
       "title": "Steps",
       "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
-      "rating": 7.1,
+      "rating": 7.2,
       "release_date": "2026-11-20",
       "poster_url": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
       "tmdb_url": "https://www.themoviedb.org/movie/1595124",
