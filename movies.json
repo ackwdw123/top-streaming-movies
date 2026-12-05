@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:22:50.801468Z",
+  "generated_at": "2026-12-05T19:56:18.583111Z",
   "source": "TMDB",
   "region": "US",
   "type": "movie",
@@ -15,19 +15,6 @@
       "providers": [
         "Amazon Prime Video",
         "Amazon Prime Video with Ads"
-      ]
-    },
-    {
-      "id": 1591961,
-      "title": "My Crazy Feminist Girlfriend",
-      "overview": "A first love comes back into your life after seven years, but this time, she’s a fiercely committed feminist who is unwavering in her beliefs. What follows is a clash of romance and principles, where neither 'love' nor 'rights' is up for compromise.",
-      "rating": 4.5,
-      "release_date": "2026-12-03",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1591961",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
       ]
     },
     {
@@ -66,7 +53,7 @@
       "id": 1255833,
       "title": "Whalefall",
       "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "rating": 7.1,
+      "rating": 7.2,
       "release_date": "2026-10-14",
       "poster_url": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
       "tmdb_url": "https://www.themoviedb.org/movie/1255833",
@@ -74,19 +61,6 @@
         "Amazon Video",
         "Apple TV Store",
         "Fandango At Home"
-      ]
-    },
-    {
-      "id": 1588626,
-      "title": "In a Holidaze",
-      "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
-      "rating": 7.1,
-      "release_date": "2026-12-02",
-      "poster_url": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1588626",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
       ]
     },
     {
@@ -100,18 +74,6 @@
       "providers": [
         "Netflix",
         "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 1801852,
-      "title": "Fraggle Rock: A Holiday Gift",
-      "overview": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
-      "rating": null,
-      "release_date": "2026-12-03",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1801852",
-      "providers": [
-        "Apple TV"
       ]
     },
     {
@@ -129,15 +91,57 @@
       ]
     },
     {
-      "id": 1616675,
-      "title": "Secrets",
-      "overview": "A single mother’s carefully rebuilt life with her daughter is threatened when her dark, violent past resurfaces, forcing her to confront old wounds and hidden truths that could unravel everything she has fought for.",
-      "rating": 6.7,
-      "release_date": "2026-11-29",
-      "poster_url": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1616675",
+      "id": 1422041,
+      "title": "LA BOLA NEGRA",
+      "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+      "rating": 7.8,
+      "release_date": "2026-09-25",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1422041",
       "providers": [
-        "Netflix"
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "id": 1125627,
+      "title": "DreamQuil",
+      "overview": "In a near future where poor air quality forces people into virtual lives, a dissatisfied mother joins a digital wellness retreat, only to return home and discover that a robotic replacement has taken her place, leading to a sinister mystery.",
+      "rating": 5.7,
+      "release_date": "2026-10-16",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1125627",
+      "providers": [
+        "Amazon Video",
+        "Apple TV Store",
+        "Google Play Movies",
+        "YouTube",
+        "Fandango At Home"
+      ]
+    },
+    {
+      "id": 1591961,
+      "title": "My Crazy Feminist Girlfriend",
+      "overview": "A man's beloved ex becomes an unapologetic feminist, clashing head-on with him over love and rights.",
+      "rating": 6.1,
+      "release_date": "2026-12-03",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1591961",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "id": 1078446,
+      "title": "Violent Night 2",
+      "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "rating": 7.1,
+      "release_date": "2026-12-02",
+      "poster_url": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1078446",
+      "providers": [
+        "Fandango At Home"
       ]
     }
   ]
