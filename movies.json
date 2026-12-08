@@ -1,9 +1,21 @@
 {
-  "generated_at": "2026-12-08T01:24:08.295391Z",
+  "generated_at": "2026-12-08T23:10:59.954713Z",
   "source": "TMDB",
   "region": "US",
   "type": "movie",
   "movies": [
+    {
+      "id": 1437511,
+      "title": "How to Rob a Bank",
+      "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "rating": 6.6,
+      "release_date": "2026-11-10",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1437511",
+      "providers": [
+        "Plex"
+      ]
+    },
     {
       "id": 1368337,
       "title": "The Odyssey",
@@ -50,6 +62,31 @@
       ]
     },
     {
+      "id": 1422041,
+      "title": "LA BOLA NEGRA",
+      "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+      "rating": 7.8,
+      "release_date": "2026-09-25",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1RQ59MdEDsd3ArHJsf0luS6R6Dd.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1422041",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 1339713,
+      "title": "Obsession",
+      "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "rating": 8.1,
+      "release_date": "2026-05-13",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1339713",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
       "id": 1765072,
       "title": "You Can See Everything",
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
@@ -64,81 +101,16 @@
       ]
     },
     {
-      "id": 1422041,
-      "title": "LA BOLA NEGRA",
-      "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-      "rating": 7.8,
-      "release_date": "2026-09-25",
-      "poster_url": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1422041",
-      "providers": [
-        "Netflix"
-      ]
-    },
-    {
-      "id": 1058424,
-      "title": "Hope",
-      "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
-      "rating": 7.0,
-      "release_date": "2026-07-15",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1058424",
-      "providers": [
-        "Amazon Video",
-        "Apple TV Store",
-        "Fandango At Home"
-      ]
-    },
-    {
-      "id": 1255833,
-      "title": "Whalefall",
-      "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "id": 950028,
+      "title": "The Invite",
+      "overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
       "rating": 7.2,
-      "release_date": "2026-10-14",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1255833",
+      "release_date": "2026-06-25",
+      "poster_url": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/950028",
       "providers": [
-        "Amazon Video",
-        "Apple TV Store",
-        "Fandango At Home"
-      ]
-    },
-    {
-      "id": 1519780,
-      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
-      "rating": 6.9,
-      "release_date": "2026-12-04",
-      "poster_url": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1519780",
-      "providers": [
-        "Disney Plus"
-      ]
-    },
-    {
-      "id": 1483525,
-      "title": "Possible Love",
-      "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
-      "rating": 7.1,
-      "release_date": "2026-09-23",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1483525",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 1402181,
-      "title": "Scene",
-      "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-      "rating": 7.7,
-      "release_date": "2026-11-05",
-      "poster_url": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1402181",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
+        "HBO Max Amazon Channel",
+        "HBO Max"
       ]
     }
   ]
