@@ -1,21 +1,9 @@
 {
-  "generated_at": "2026-12-20T16:54:20.101319Z",
+  "generated_at": "2026-12-21T20:51:15.115177Z",
   "source": "TMDB",
   "region": "US",
   "type": "movie",
   "movies": [
-    {
-      "id": 1170608,
-      "title": "Dune: Part Three",
-      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "rating": 7.4,
-      "release_date": "2026-12-15",
-      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1170608",
-      "providers": [
-        "Fandango At Home"
-      ]
-    },
     {
       "id": 940009,
       "title": "Ray Gunn",
@@ -89,6 +77,22 @@
       ]
     },
     {
+      "id": 791523,
+      "title": "Wildwood",
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "rating": 8.3,
+      "release_date": "2026-10-22",
+      "poster_url": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/791523",
+      "providers": [
+        "Amazon Video",
+        "Apple TV Store",
+        "Google Play Movies",
+        "YouTube",
+        "Fandango At Home"
+      ]
+    },
+    {
       "id": 1400940,
       "title": "Clayface",
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
@@ -102,19 +106,6 @@
         "Google Play Movies",
         "YouTube",
         "Fandango At Home"
-      ]
-    },
-    {
-      "id": 1619544,
-      "title": "Crappy Birthday to You",
-      "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
-      "rating": 4.8,
-      "release_date": "2026-12-18",
-      "poster_url": "https://image.tmdb.org/t/p/w500/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1619544",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
       ]
     },
     {
@@ -134,13 +125,27 @@
       ]
     },
     {
-      "id": 1515392,
-      "title": "Bad Day",
-      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "rating": 6.2,
-      "release_date": "2026-12-11",
-      "poster_url": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1515392",
+      "id": 1381273,
+      "title": "Paper Tiger",
+      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "rating": 7.1,
+      "release_date": "2026-11-13",
+      "poster_url": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1381273",
+      "providers": [
+        "Amazon Video",
+        "Apple TV Store",
+        "Fandango At Home"
+      ]
+    },
+    {
+      "id": 1619544,
+      "title": "Crappy Birthday to You",
+      "overview": "Amid marital turmoil and a canceled birthday celebration, a couple faces unexpected guests, including a medium, who force everyone's secrets out.",
+      "rating": 4.8,
+      "release_date": "2026-12-18",
+      "poster_url": "https://image.tmdb.org/t/p/w500/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1619544",
       "providers": [
         "Netflix",
         "Netflix Standard with Ads"
