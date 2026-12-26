@@ -1,9 +1,22 @@
 {
-  "generated_at": "2026-12-25T18:23:15.571319Z",
+  "generated_at": "2026-12-26T17:24:03.420119Z",
   "source": "TMDB",
   "region": "US",
   "type": "movie",
   "movies": [
+    {
+      "id": 1579433,
+      "title": "Mission: Cross 2",
+      "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "rating": 7.3,
+      "release_date": "2026-12-25",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1579433",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
     {
       "id": 1457866,
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
@@ -63,6 +76,18 @@
       ]
     },
     {
+      "id": 1260649,
+      "title": "Jumanji: Open World",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "rating": 7.6,
+      "release_date": "2026-12-23",
+      "poster_url": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1260649",
+      "providers": [
+        "Fandango At Home"
+      ]
+    },
+    {
       "id": 1585239,
       "title": "Club Kid",
       "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
@@ -76,19 +101,6 @@
         "Google Play Movies",
         "YouTube",
         "Fandango At Home"
-      ]
-    },
-    {
-      "id": 1395907,
-      "title": "Adhure Hum Adhure Tum",
-      "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
-      "rating": 10.0,
-      "release_date": "2026-12-24",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1395907",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
       ]
     },
     {
@@ -108,15 +120,16 @@
       ]
     },
     {
-      "id": 1620334,
-      "title": "Revenge",
-      "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
-      "rating": 5.2,
-      "release_date": "2026-12-23",
-      "poster_url": "https://image.tmdb.org/t/p/w500/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1620334",
+      "id": 1322273,
+      "title": "Aakasamlo Oka Tara",
+      "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+      "rating": 8.6,
+      "release_date": "2026-11-20",
+      "poster_url": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1322273",
       "providers": [
-        "Netflix"
+        "Netflix",
+        "Netflix Standard with Ads"
       ]
     },
     {
@@ -127,22 +140,6 @@
       "release_date": "2026-09-16",
       "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
       "tmdb_url": "https://www.themoviedb.org/movie/1423191",
-      "providers": [
-        "Amazon Video",
-        "Apple TV Store",
-        "Google Play Movies",
-        "YouTube",
-        "Fandango At Home"
-      ]
-    },
-    {
-      "id": 1400940,
-      "title": "Clayface",
-      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "rating": 7.7,
-      "release_date": "2026-10-19",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1400940",
       "providers": [
         "Amazon Video",
         "Apple TV Store",
