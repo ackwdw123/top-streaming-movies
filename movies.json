@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T19:33:52.026238Z",
+  "generated_at": "2027-01-01T19:29:48.313945Z",
   "source": "TMDB",
   "region": "US",
   "type": "movie",
   "movies": [
     {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
-      "rating": 7.6,
-      "release_date": "2026-11-18",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1300968",
+      "id": 1248832,
+      "title": "Digger",
+      "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "rating": 7.4,
+      "release_date": "2026-09-28",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1248832",
       "providers": [
         "Amazon Video",
         "Apple TV Store",
@@ -21,13 +21,26 @@
       ]
     },
     {
-      "id": 1248832,
-      "title": "Digger",
-      "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-      "rating": 7.4,
-      "release_date": "2026-09-28",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1248832",
+      "id": 969681,
+      "title": "Spider-Man: Brand New Day",
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "rating": 8.4,
+      "release_date": "2026-07-29",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/969681",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+      "rating": 7.6,
+      "release_date": "2026-11-18",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1300968",
       "providers": [
         "Amazon Video",
         "Apple TV Store",
@@ -53,26 +66,29 @@
       ]
     },
     {
-      "id": 969681,
-      "title": "Spider-Man: Brand New Day",
-      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "rating": 8.4,
-      "release_date": "2026-07-29",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/969681",
+      "id": 791523,
+      "title": "Wildwood",
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "rating": 8.2,
+      "release_date": "2026-10-22",
+      "poster_url": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/791523",
       "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
+        "Amazon Video",
+        "Apple TV Store",
+        "Google Play Movies",
+        "YouTube",
+        "Fandango At Home"
       ]
     },
     {
-      "id": 1400336,
-      "title": "Focker In-Law",
-      "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-      "rating": 6.8,
-      "release_date": "2026-11-21",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3WtMvpa21veH78hTvXATpuyA2N.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1400336",
+      "id": 1423191,
+      "title": "Resident Evil",
+      "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "rating": 7.5,
+      "release_date": "2026-09-16",
+      "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1423191",
       "providers": [
         "Amazon Video",
         "Apple TV Store",
@@ -85,7 +101,7 @@
       "id": 1567605,
       "title": "Ebenezer",
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "rating": 7.5,
+      "rating": 7.4,
       "release_date": "2026-11-11",
       "poster_url": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
       "tmdb_url": "https://www.themoviedb.org/movie/1567605",
@@ -111,44 +127,36 @@
       ]
     },
     {
-      "id": 1423191,
-      "title": "Resident Evil",
-      "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "rating": 7.5,
-      "release_date": "2026-09-16",
-      "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1423191",
+      "id": 687163,
+      "title": "Project Hail Mary",
+      "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+      "rating": 8.6,
+      "release_date": "2026-03-15",
+      "poster_url": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/687163",
+      "providers": [
+        "Amazon Prime Video",
+        "fuboTV",
+        "MGM+ Amazon Channel",
+        "Philo",
+        "MGM Plus Roku Premium Channel",
+        "MGM Plus",
+        "Amazon Prime Video with Ads"
+      ]
+    },
+    {
+      "id": 1400336,
+      "title": "Focker In-Law",
+      "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "rating": 6.7,
+      "release_date": "2026-11-21",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3WtMvpa21veH78hTvXATpuyA2N.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/1400336",
       "providers": [
         "Amazon Video",
         "Apple TV Store",
         "Google Play Movies",
         "YouTube",
-        "Fandango At Home"
-      ]
-    },
-    {
-      "id": 1084244,
-      "title": "Toy Story 5",
-      "overview": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
-      "rating": 8.2,
-      "release_date": "2026-06-17",
-      "poster_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1084244",
-      "providers": [
-        "Disney Plus"
-      ]
-    },
-    {
-      "id": 1375441,
-      "title": "Primetime",
-      "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
-      "rating": 6.6,
-      "release_date": "2026-09-23",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
-      "tmdb_url": "https://www.themoviedb.org/movie/1375441",
-      "providers": [
-        "Amazon Video",
-        "Apple TV Store",
         "Fandango At Home"
       ]
     }
